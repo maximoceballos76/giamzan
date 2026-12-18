@@ -1,0 +1,5 @@
+# Material crudo bajado de redes y bancos de fotos; el sitio usa las versiones optimizadas de img/
+fuentes-redes/
+fuentes-fotos/
+# Configuración local de Claude
+.claude/
